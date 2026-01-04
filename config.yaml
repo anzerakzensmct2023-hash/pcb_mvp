@@ -1,0 +1,17 @@
+# PCB CAM MVP configuration
+# Units: millimeters assumed throughout
+
+# Pressure for Class A (tracks + silkscreen) when depositing ink
+pressure_class_A: 0.5  # controller-specific units
+
+# Pressure for Class C (pads) when depositing ink
+pressure_class_C: 0.8  # controller-specific units
+
+# Spindle speed (RPM) used for drilling
+drill_rpm: 8000
+
+# Drill depth (negative = into material). Units: mm
+drill_depth: -1.5
+
+# Safe travel height above the workpiece in mm
+safe_z: 5.0
